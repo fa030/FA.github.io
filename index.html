@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Hobby Corner</title>
+  <meta name="description" content="A personal page about crocheting, anime, creative hobbies, food and collecting.">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">&#10024; Nickname</a>
+    <button class="menu-toggle js-only" id="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">&#9776;</button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#crocheting">Crocheting</a>
+      <a href="#anime">Anime</a>
+      <a href="#creative">Creative</a>
+      <a href="#food">Food &amp; Collecting</a>
+      <a href="#favourites">Favourites</a>
+      <button class="theme-toggle js-only" id="theme-toggle" aria-label="Toggle dark mode">&#127769;</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Hi, I'm <span class="accent">Nickname</span>!</h1>
+      <p class="tagline">Yarn, anime, doodles and snacks &ndash; welcome to my happy place.</p>
+      <p>Scroll down to see what I love, what I make, and what I recommend.</p>
+    </section>
+
+    <section class="tools js-only" aria-label="Filter and search">
+      <div class="filters" id="filters" role="group" aria-label="Filter by hobby">
+        <button class="pill active" data-filter="all">All</button>
+        <button class="pill" data-filter="crocheting">Crocheting</button>
+        <button class="pill" data-filter="anime">Anime</button>
+        <button class="pill" data-filter="creative">Creative</button>
+        <button class="pill" data-filter="food">Food &amp; Collecting</button>
+      </div>
+      <label class="search">
+        <span class="visually-hidden">Search</span>
+        <input type="search" id="search" placeholder="Search projects and favourites...">
+      </label>
+      <p id="empty" class="empty" hidden>Nothing found &ndash; try another word or filter.</p>
+    </section>
+
+    <section id="crocheting" class="hobby" data-hobby="crocheting">
+      <h2>&#129526; Crocheting</h2>
+      <p>Turning a ball of yarn into something cuddly is pure magic. Replace this text with why you love it.</p>
+      <div class="cards">
+        <article class="card" data-hobby="crocheting" data-tags="project amigurumi">
+          <h3>Project: Little Amigurumi</h3>
+          <p>Placeholder text about a small stuffed creature.</p>
+        </article>
+        <article class="card" data-hobby="crocheting" data-tags="project blanket">
+          <h3>Project: Cozy Blanket</h3>
+          <p>Placeholder text about a colourful blanket.</p>
+        </article>
+        <article class="card tip" data-hobby="crocheting" data-tags="tip yarn">
+          <h3>Tip</h3>
+          <p>Placeholder tip: count your stitches at the end of every round.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="anime" class="hobby" data-hobby="anime">
+      <h2>&#127884; Anime</h2>
+      <p>Stories, music and worlds I get lost in. Replace this text with what draws you to anime.</p>
+      <div class="cards">
+        <article class="card" data-hobby="anime" data-tags="highlight series">
+          <h3>Highlight: A Series I Loved</h3>
+          <p>Placeholder text about a favourite watching moment.</p>
+        </article>
+        <article class="card" data-hobby="anime" data-tags="highlight movie">
+          <h3>Highlight: A Great Movie</h3>
+          <p>Placeholder text about a favourite film.</p>
+        </article>
+        <article class="card tip" data-hobby="anime" data-tags="tip watching">
+          <h3>Tip</h3>
+          <p>Placeholder tip: start with a short series if you are new.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="creative" class="hobby" data-hobby="creative">
+      <h2>&#127912; Creative</h2>
+      <p>Drawing, music, writing and other little experiments. Replace this text with your own words.</p>
+      <div class="cards">
+        <article class="card" data-hobby="creative" data-tags="project drawing">
+          <h3>Project: Sketchbook Page</h3>
+          <p>Placeholder text about a drawing project.</p>
+        </article>
+        <article class="card" data-hobby="creative" data-tags="project music writing">
+          <h3>Project: Song or Story</h3>
+          <p>Placeholder text about something you wrote or played.</p>
+        </article>
+        <article class="card tip" data-hobby="creative" data-tags="tip practice">
+          <h3>Tip</h3>
+          <p>Placeholder tip: a few minutes every day beats one long session.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="food" class="hobby" data-hobby="food">
+      <h2>&#127850; Food &amp; Collecting</h2>
+      <p>Tasty things to bake and cute things to keep. Replace this text with your own words.</p>
+      <div class="cards">
+        <article class="card" data-hobby="food" data-tags="project baking recipe">
+          <h3>Project: Weekend Baking</h3>
+          <p>Placeholder text about a favourite bake.</p>
+        </article>
+        <article class="card" data-hobby="food" data-tags="highlight collection">
+          <h3>Highlight: My Collection</h3>
+          <p>Placeholder text about a collection you are proud of.</p>
+        </article>
+        <article class="card tip" data-hobby="food" data-tags="tip cooking">
+          <h3>Tip</h3>
+          <p>Placeholder tip: read the whole recipe before you start.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="favourites" class="hobby favourites">
+      <h2>&#11088; Favourites</h2>
+      <ul class="fav-list">
+        <li data-hobby="anime" data-tags="anime title">Favourite anime title (text only)</li>
+        <li data-hobby="crocheting" data-tags="pattern crochet">Favourite crochet pattern</li>
+        <li data-hobby="food" data-tags="recipe baking">Favourite recipe</li>
+        <li data-hobby="food" data-tags="collection item">Favourite collection item</li>
+        <li data-hobby="creative" data-tags="music song">Favourite song to listen to</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>A personal hobby page. Made with love, plain HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
